@@ -1,0 +1,6 @@
+{
+  "name": "AI Santé",
+  "description": "Une application de santé intelligente et premium avec assistant IA, suivi nutritionnel, historique d’activité, analyse de symptômes, et un compagnon animé.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
